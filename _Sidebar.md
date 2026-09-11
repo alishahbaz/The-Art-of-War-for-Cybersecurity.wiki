@@ -1,6 +1,6 @@
 # Art of War Cyber
 
-[Home](https://github.com/alishahbaz/The-Art-of-War-for-Cybersecurity/wiki/Home.md)
+[Home](https://github.com/alishahbaz/The-Art-of-War-for-Cybersecurity)
 
 ## 8 Lessons
 
